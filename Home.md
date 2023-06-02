@@ -5,4 +5,4 @@
 
 ### Docs:
 
-[Exporting your Game](https://github.com/Snail-IDE/Snail-IDE-Wiki/wiki/Packaging-Your-Projects)
+[Exporting your Game](https://github.com/Snail-IDE/Snail-IDE-Wiki/wiki/Packaging-Your-Games)
